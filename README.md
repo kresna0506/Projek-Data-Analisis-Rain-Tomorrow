@@ -18,4 +18,4 @@ Proyek akhir mata kuliah Data Science yang bertujuan membangun model klasifikasi
 ## Cara Menjalankan di Lokal
 1. Clone repositori ini:
    ```bash
-   git clone https://github.com/kresna0506/Prediksi-Curah-Hujan-Australia.git
+   git clone https://github.com/kresna0506/Projek-Data-Analisis-Rain-Tomorrow.git
